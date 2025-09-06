@@ -1,4 +1,4 @@
-Este Wiki contiene el desarrollo del **Laboratorio 1** organizado por numerales, con análisis, resultados y conclusiones.
+Este Wiki contiene los análisis del **Laboratorio 1** 
 
 ## Índice 
 1. [Análisis preliminar](./1.-Analisis-preliminar)
