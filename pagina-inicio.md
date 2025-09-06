@@ -6,5 +6,5 @@ Este Wiki contiene el desarrollo del **Laboratorio 1** organizado por numerales,
 3. [Preprocesamiento de datos](./3.-Preprocesamiento)
 4. [Entrenamiento de modelos](./4.-Entrenamiento-de-modelos)
 5. [Prueba con muestra artificial](./5.-Prueba-con-muestra-artificial)
-6. [Validación cruzada](./6.-Validacion-cruzada)
-7. [Conclusiones](./7.-Conclusiones)
+6. [Validación cruzada] (no presentada)
+
